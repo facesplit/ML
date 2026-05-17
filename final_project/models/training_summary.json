@@ -1,0 +1,34 @@
+{
+  "best_model": "LogisticRegression",
+  "cv_results": [
+    {
+      "model": "LogisticRegression",
+      "cv_roc_auc_mean": 0.8451518995287554,
+      "cv_roc_auc_std": 0.011123845161341194
+    },
+    {
+      "model": "DecisionTree",
+      "cv_roc_auc_mean": 0.8092125220748505,
+      "cv_roc_auc_std": 0.007319488917675133
+    },
+    {
+      "model": "RandomForest",
+      "cv_roc_auc_mean": 0.8397361281593927,
+      "cv_roc_auc_std": 0.008960902554708163
+    },
+    {
+      "model": "XGBoost",
+      "cv_roc_auc_mean": 0.8309866213897912,
+      "cv_roc_auc_std": 0.008889654244850307
+    },
+    {
+      "model": "LightGBM",
+      "cv_roc_auc_mean": 0.8228897807623724,
+      "cv_roc_auc_std": 0.00976395701951742
+    }
+  ],
+  "n_train": 5634,
+  "n_test": 1409,
+  "churn_rate_train": 0.2653532126375577,
+  "churn_rate_test": 0.2654364797728886
+}
