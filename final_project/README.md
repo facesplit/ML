@@ -1,6 +1,5 @@
 # Customer Churn Prediction — Advanced ML Final Project
-
-https://youtu.be/UYOAciNg2ik
+[![Project](https://img.shields.io/badge/Demo-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/UYOAciNg2ik)
 
 End-to-end machine-learning pipeline for the Advanced Machine Learning
 final project. Topic: **Project 1 — Customer Churn Prediction**.
@@ -41,9 +40,7 @@ final_project/
 │   ├── inference.py                            # KZ inference runner
 │   ├── run_evaluation.py                       # full evaluation runner
 │   ├── run_kazakhstan_analysis.py              # KZ business figures
-│   ├── generate_kazakhstan_dataset.py          # synthetic-data generator
-│   ├── build_notebook.py                       # rebuilds the .ipynb
-│   └── build_documentation.py                  # builds the PDF report
+│   └── generate_kazakhstan_dataset.py          # synthetic-data generator
 ├── results/
 │   ├── metrics.csv                             # held-out test metrics
 │   ├── best_threshold.json                     # F1-tuned threshold
@@ -60,7 +57,7 @@ final_project/
 ├── documentation/
 │   └── Project_Documentation.pdf               # 13-page report
 ├── presentation/
-│   └── video_link.txt                          # to be filled with link
+│   └── video_link.txt                          # video link
 └── README.md
 ```
 
